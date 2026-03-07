@@ -4,7 +4,7 @@ module BessAI
   class Config
     attr_reader :api_key, :base_url, :timeout, :max_retries, :headers
 
-    DEFAULT_BASE_URL = "https://api.bessai.com"
+    DEFAULT_BASE_URL = "https://api.bess-ai.com"
     DEFAULT_TIMEOUT = 30
     DEFAULT_MAX_RETRIES = 3
 
