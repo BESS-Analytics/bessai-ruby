@@ -25,7 +25,7 @@ module BessAI
         .sub("https://", "wss://")
         .sub("http://", "ws://")
 
-      url = "#{base_url}/api/v1/calls/#{call_id}/stream?token=#{@http_client.config.api_key}"
+      url = "#{base_url}/v1/calls/#{call_id}/stream?token=#{@http_client.config.api_key}"
       uri = URI.parse(url)
 
       port = uri.port || (uri.scheme == "wss" ? 443 : 80)

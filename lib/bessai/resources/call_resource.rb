@@ -43,6 +43,10 @@ module BessAI
       def delete(call_id)
         @http.delete("/v1/calls/#{call_id}")
       end
+
+      def get_recording(call_id)
+        @http.get_bytes("/v1/calls/#{call_id}/recording")
+      end
     end
   end
 end

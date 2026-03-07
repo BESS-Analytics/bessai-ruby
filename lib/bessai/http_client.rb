@@ -35,6 +35,19 @@ module BessAI
       request(:delete, path)
     end
 
+    def get_bytes(path, params = nil)
+      uri = build_uri(path, params)
+      http = create_http(uri)
+      req = Net::HTTP::Get.new(uri)
+      apply_headers(req)
+      response = http.request(req)
+      status = response.code.to_i
+      unless status >= 200 && status < 300
+        raise build_error(status, response.body)
+      end
+      response.body
+    end
+
     def upload_file(path, file_path, field_name = "file")
       uri = build_uri(path)
       boundary = "BessAI#{SecureRandom.hex(16)}"
