@@ -10,9 +10,12 @@ module BessAI
       # CRUD
 
       def create(**params)
+        @http.post("/v1/workflows", params)
+      end
+
+      def generate(**params)
         @http.post("/v1/workflows/generate", params)
       end
-      alias generate create
 
       def refine(workflow_id, **params)
         @http.post("/v1/workflows/#{workflow_id}/refine", params)
