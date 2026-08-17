@@ -20,7 +20,7 @@ module BessAI
       :language, :responsiveness, :endpointing_ms, :interruption_sensitivity,
       :enable_backchannel, :response_delay_ms, :end_call_after_silence_ms,
       :max_call_duration_ms, :reminder_trigger_ms, :reminder_max_count,
-      :background_sound, :analytics_prompt, :analytics_model_provider, :analytics_model,
+      :background_sound, :background_sound_volume, :thinking_sound, :analytics_prompt, :analytics_model_provider, :analytics_model,
       :enable_sentiment_analysis, :enable_summary_generation,
       :knowledge_base_ids, :webhook_url, :mcp_config, :native_tools_config,
       :post_call_analysis_config,
